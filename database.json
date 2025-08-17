@@ -1,0 +1,203 @@
+{
+  "hemograma": {
+    "hemoglobina": {
+      "nome": "Hemoglobina",
+      "unidade": "g/dL",
+      "referencia": {
+        "homem": [13.5, 17.5],
+        "mulher": [12.0, 16.0],
+        "crianca": [11.0, 14.0]
+      },
+      "alteracoes": {
+        "baixa": {
+          "leve": "Anemia leve",
+          "moderada": "Anemia moderada",
+          "critica": "Anemia grave (ferropriva, megaloblástica)",
+          "causa": "Pode indicar deficiência de ferro, deficiência de vitamina B12 ou folato, sangramentos ou doenças crônicas."
+        },
+        "alta": {
+          "leve": "Policitemia leve",
+          "moderada": "Policitemia moderada",
+          "critica": "Policitemia Vera",
+          "causa": "Pode ser causada por desidratação, doenças pulmonares, tabagismo ou produção excessiva de glóbulos vermelhos pela medula óssea."
+        }
+      }
+    },
+    "hematocrito": {
+        "nome": "Hematócrito",
+        "unidade": "%",
+        "referencia": {
+            "homem": [40, 52],
+            "mulher": [36, 48],
+            "crianca": [32, 44]
+        },
+        "alteracoes": {
+            "baixa": {
+                "leve": "Anemia leve",
+                "moderada": "Anemia moderada",
+                "critica": "Anemia grave",
+                "causa": "Similar à hemoglobina baixa, indica uma proporção reduzida de glóbulos vermelhos."
+            },
+            "alta": {
+                "leve": "Policitemia leve",
+                "moderada": "Policitemia moderada",
+                "critica": "Policitemia grave",
+                "causa": "Similar à hemoglobina alta, indica uma maior concentração de glóbulos vermelhos."
+            }
+        }
+    },
+    "leucocitos": {
+        "nome": "Leucócitos",
+        "unidade": "/mm³",
+        "referencia": {
+            "todos": [4000, 11000]
+        },
+        "alteracoes": {
+            "baixa": {
+                "leve": "Leucopenia leve",
+                "moderada": "Leucopenia moderada",
+                "critica": "Leucopenia grave (risco de infecção)",
+                "causa": "Pode ser causada por infecções virais (Leucopenia viral), quimioterapia, ou doenças da medula óssea."
+            },
+            "alta": {
+                "leve": "Leucocitose leve",
+                "moderada": "Leucocitose infecciosa",
+                "critica": "Leucemia mieloide ou reação leucemoide",
+                "causa": "Geralmente indica infecção bacteriana, inflamação ou, em casos mais graves, leucemia."
+            }
+        }
+    },
+    "plaquetas": {
+        "nome": "Plaquetas",
+        "unidade": "/mm³",
+        "referencia": {
+            "todos": [150000, 450000]
+        },
+        "alteracoes": {
+            "baixa": {
+                "leve": "Trombocitopenia leve",
+                "moderada": "Trombocitopenia moderada",
+                "critica": "Trombocitopenia grave (Púrpura Trombocitopênica)",
+                "causa": "Pode ser causada por infecções virais, uso de certos medicamentos, ou doenças autoimunes."
+            },
+            "alta": {
+                "leve": "Trombocitose leve",
+                "moderada": "Trombocitose",
+                "critica": "Trombocitose essencial",
+                "causa": "Pode ocorrer em resposta a infecções, inflamações ou deficiência de ferro."
+            }
+        }
+    }
+  },
+  "funcao_renal": {
+    "creatinina": {
+      "nome": "Creatinina",
+      "unidade": "mg/dL",
+      "referencia": {
+        "homem": [0.7, 1.3],
+        "mulher": [0.6, 1.1],
+        "crianca": [0.3, 0.7]
+      },
+      "alteracoes": {
+        "alta": {
+          "leve": "Possível sobrecarga renal",
+          "moderada": "Insuficiência renal aguda ou crônica",
+          "critica": "Insuficiência renal grave",
+          "causa": "Níveis elevados sugerem que os rins não estão filtrando o sangue adequadamente. Pode indicar insuficiência renal, desidratação grave ou rabdomiólise."
+        }
+      }
+    },
+    "ureia": {
+        "nome": "Ureia",
+        "unidade": "mg/dL",
+        "referencia": {
+            "adulto": [10, 50],
+            "crianca": [5, 30]
+        },
+        "alteracoes": {
+            "alta": {
+                "leve": "Aumento leve de ureia",
+                "moderada": "Suspeita de insuficiência renal ou desidratação",
+                "critica": "Insuficiência renal significativa ou hipovolemia",
+                "causa": "Pode aumentar com a insuficiência renal, dieta rica em proteínas, sangramento gastrointestinal ou desidratação."
+            }
+        }
+    }
+  },
+  "perfil_hepatico": {
+    "tgo_ast": {
+        "nome": "TGO (AST)",
+        "unidade": "U/L",
+        "referencia": {
+            "todos": [5, 40]
+        },
+        "alteracoes": {
+            "alta": {
+                "leve": "Lesão hepática leve",
+                "moderada": "Hepatite viral ou medicamentosa",
+                "critica": "Lesão hepática grave (Hepatite alcoólica, Cirrose)",
+                "causa": "Enzima presente no fígado, coração e músculos. A elevação indica lesão em um desses órgãos."
+            }
+        }
+    },
+    "tgp_alt": {
+        "nome": "TGP (ALT)",
+        "unidade": "U/L",
+        "referencia": {
+            "todos": [7, 56]
+        },
+        "alteracoes": {
+            "alta": {
+                "leve": "Lesão hepática leve",
+                "moderada": "Hepatite viral ou medicamentosa",
+                "critica": "Lesão hepática grave (Hepatite, Cirrose)",
+                "causa": "Enzima mais específica do fígado. Sua elevação é um forte indicativo de lesão hepática."
+            }
+        }
+    }
+  },
+  "eletrolitos": {
+    "sodio": {
+        "nome": "Sódio (Na+)",
+        "unidade": "mEq/L",
+        "referencia": {
+            "todos": [135, 145]
+        },
+        "alteracoes": {
+            "baixa": {
+                "leve": "Hiponatremia leve",
+                "moderada": "Hiponatremia por SIADH ou insuficiência adrenal",
+                "critica": "Hiponatremia grave",
+                "causa": "Pode ser causada por excesso de líquidos, insuficiência cardíaca, renal ou SIADH."
+            },
+            "alta": {
+                "leve": "Hipernatremia leve",
+                "moderada": "Hipernatremia por desidratação",
+                "critica": "Hipernatremia grave",
+                "causa": "Geralmente causada por desidratação, perda de água (diabetes insipidus) ou ingestão excessiva de sal."
+            }
+        }
+    },
+    "potassio": {
+        "nome": "Potássio (K+)",
+        "unidade": "mEq/L",
+        "referencia": {
+            "todos": [3.5, 5.5]
+        },
+        "alteracoes": {
+            "baixa": {
+                "leve": "Hipocalemia leve",
+                "moderada": "Hipocalemia (diuréticos, vômito, alcalose)",
+                "critica": "Hipocalemia grave (risco de arritmias)",
+                "causa": "Pode ser causada por uso de diuréticos, vômitos, diarreia ou alcalose."
+            },
+            "alta": {
+                "leve": "Hipercalemia leve",
+                "moderada": "Hipercalemia (IRA, hemólise)",
+                "critica": "Hipercalemia grave (risco de parada cardíaca)",
+                "causa": "Pode ser causada por insuficiência renal aguda (IRA), uso de certos medicamentos ou destruição celular (hemólise)."
+            }
+        }
+    }
+  }
+}

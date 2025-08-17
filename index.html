@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de Exames Laboratoriais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Análise de Exames Laboratoriais</h1>
+            <p>Insira os dados do paciente e os resultados dos exames para uma análise clínica automatizada.</p>
+        </header>
+
+        <main>
+            <form id="exam-form">
+                <section class="patient-data">
+                    <h2>Dados do Paciente</h2>
+                    <div class="form-group">
+                        <label for="sexo">Sexo:</label>
+                        <select id="sexo" name="sexo" required>
+                            <option value="">Selecione...</option>
+                            <option value="homem">Masculino</option>
+                            <option value="mulher">Feminino</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="faixa-etaria">Faixa Etária:</label>
+                        <select id="faixa-etaria" name="faixa-etaria" required>
+                            <option value="">Selecione...</option>
+                            <option value="crianca">0-12 anos</option>
+                            <option value="adulto">13-59 anos</option>
+                            <option value="idoso">60+ anos</option>
+                        </select>
+                    </div>
+                </section>
+
+                <section class="exam-data">
+                    <h2>Resultados dos Exames</h2>
+                    <!-- Campos dos exames serão inseridos aqui pelo JS -->
+                </section>
+
+                <button type="submit" class="btn-analyze">Analisar Resultados</button>
+            </form>
+
+            <section id="results-section" class="hidden">
+                <h2>Resultados da Análise</h2>
+                <div id="results-output"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Atenção: Esta ferramenta é um auxílio ao raciocínio clínico e não substitui a avaliação médica. Os dados não são salvos.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
